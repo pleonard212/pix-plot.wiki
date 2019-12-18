@@ -9,24 +9,32 @@
 5. Create a new environment for pixplot:
 
 `conda create --name pixppot python=3.6` (Tensorflow will not yet work easily with python 3.7)
+
 `conda activate pixplot`
 
 6. Get the basics of CUDA and cuDNN set up:
 
 `conda install cudatoolkit=10.0`
+
 `conda install -c anaconda cudnn=7.6.4`
 
 
 7. Install `pixplot` and supporting packages:
+
 `pip install pixplot` (will install the CPU version of TensorFlow)
+
 `pip install tensorflow-gpu==1.15.0` (the GPU-accelerated version)
+
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
 
 8. Get a sample dataset:
 
 `python`
+
 `import image_datasets`
+
 `image_datasets.oslomini.download()`
+
 (now exit python)
 
 8. Test the installation:
