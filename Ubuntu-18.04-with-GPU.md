@@ -39,5 +39,5 @@
 
 8. Test the installation:
 
-`time pixplot --images="datasets/oslomini/images/*.jpg` --metadata="datasets/oslomini/metadata.csv"
+`time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata.csv"
 
