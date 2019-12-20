@@ -39,7 +39,7 @@
 
 8. Test the installation:
 
-`time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata.csv"`
+`time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata/metadata.csv"`
 
 In another terminal window, you can run `watch -n 0.1 nvidia-smi` to monitor how TensorFlow uses your GPU.
 
