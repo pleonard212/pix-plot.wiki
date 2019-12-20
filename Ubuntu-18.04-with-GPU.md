@@ -8,7 +8,7 @@
 
 5. Create a new environment for pixplot:
 
-`conda create --name pixppot python=3.6` (Tensorflow will not yet work easily with python 3.7)
+`conda create --name pixplot python=3.6` (Tensorflow will not yet work easily with python 3.7)
 
 `conda activate pixplot`
 
