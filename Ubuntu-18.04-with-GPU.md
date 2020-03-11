@@ -23,7 +23,7 @@
 
 `pip install pixplot` (will install the CPU version of TensorFlow)
 
-`pip install tensorflow-gpu==1.15.0` (the GPU-accelerated version)
+`pip install tensorflow-gpu==2.0.0` (the GPU-accelerated version)
 
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
 
@@ -39,7 +39,7 @@
 
 8. Test the installation:
 
-`time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata/metadata.csv"`
+`time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata/metadata.csv" --shuffle`
 
 In another terminal window, you can run `watch -n 0.1 nvidia-smi` to monitor how TensorFlow uses your GPU.
 
