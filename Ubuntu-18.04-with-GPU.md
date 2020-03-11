@@ -16,7 +16,7 @@
 
 `conda install cudatoolkit=10.0`
 
-`conda install -c anaconda cudnn=7.6.4`
+`conda install -c anaconda cudnn`
 
 
 7. Install `pixplot` and supporting packages:
