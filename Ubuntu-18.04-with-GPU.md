@@ -1,4 +1,4 @@
-1. Start with a blank hard drive and [this set of recommendations from Puget Systems](https://www.pugetsystems.com/labs/hpc/The-Best-Way-To-Install-Ubuntu-18-04-with-NVIDIA-Drivers-and-any-Desktop-Flavor-1178/). 
+1. Start with a blank hard drive and [this set of recommendations from Puget Systems](https://www.pugetsystems.com/labs/hpc/The-Best-Way-To-Install-Ubuntu-18-04-with-NVIDIA-Drivers-and-any-Desktop-Flavor-1178/). (Make sure you follow their recommendation to install `build-essential` in step 6, which contains the `gcc` compiler you'll need for the `hdbscan` module later on.)
 
 2. In [step 6](https://www.pugetsystems.com/labs/hpc/The-Best-Way-To-Install-Ubuntu-18-04-with-NVIDIA-Drivers-and-any-Desktop-Flavor-1178/#step-6-install-the-nvidia-display-driver) of the Puget Systems walkthrough, install `nvidia-driver-435` (current as of December 2019) instead of `nvidia-390`.
 
