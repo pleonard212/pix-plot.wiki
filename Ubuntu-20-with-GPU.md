@@ -31,7 +31,7 @@
 
 `image_datasets.oslomini.download()`
 
-(now exit python via `exit` or <kbd>CTRL</kbd>+<kbd>D</kbd>)
+(now exit python via `exit()` or <kbd>CTRL</kbd>+<kbd>D</kbd>)
 
 7. Test the installation:
 
