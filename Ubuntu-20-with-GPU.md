@@ -12,6 +12,7 @@
 4. Ubuntu 20 ships with CUDA 10.2 already configured if you have an NVidia graphics card. But we need to add support for [CUDNN](https://developer.nvidia.com/cudnn) via Anaconda, and we'll actually be installing a slightly older variant of CUDA (10.1) specific to your virtual environment. This won't harm your main Ubuntu operating system.
 
 `conda install cudatoolkit=10.1` 
+
 `conda install -c anaconda cudnn`
 
 5. Install `pixplot` and supporting packages:
