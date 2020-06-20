@@ -6,6 +6,7 @@
 
 `conda create --name pixplot python=3.6` (Tensorflow will not yet work easily with python 3.7)
 
+
 `conda activate pixplot`
 
 4. Ubuntu 20 ships with CUDA 10.2 already configured if you have an NVidia graphics card. But we need to add support for [CUDNN](https://developer.nvidia.com/cudnn) via Anaconda, and we'll actually be installing a slightly older variant of CUDA (10.1) specific to your virtual environment. This won't harm your main Ubuntu operating system.
