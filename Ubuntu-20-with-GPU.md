@@ -11,7 +11,7 @@
 
 4. Ubuntu 20 ships with CUDA 10.2 already configured if you have an NVidia graphics card. But we need to add support for [CUDNN](https://developer.nvidia.com/cudnn) via Anaconda, and we'll actually be installing a slightly older variant of CUDA (10.1) specific to your virtual environment. This won't harm your main Ubuntu operating system.
 
-`conda install cudatoolkit=10.1` 
+`conda install cudatoolkit=10.0` 
 
 `conda install -c anaconda cudnn`
 
@@ -19,7 +19,9 @@
 
 `pip install pixplot` (will install the CPU version of TensorFlow, probably version 2.2 as of June 2020)
 
-`pip install tensorflow-gpu` (the GPU-accelerated version, in sync with whatever version of regular tensorflow came from the above.)
+`pip install tensorflow==1.14.0` (This will get you on a version of TF that is known good)
+
+`pip install tensorflow-gpu==1.14.0` (This adds in the GPU-accelerated version)
 
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
 
