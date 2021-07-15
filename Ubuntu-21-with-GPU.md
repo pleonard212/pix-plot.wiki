@@ -14,7 +14,7 @@
 
 `conda install cudatoolkit=10.0`
 
-`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/[_user_name_]/miniconda3/envs/pixplot/lib/`
+`export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/[user_name]/miniconda3/envs/pixplot/lib/`
 
 5. Install `pixplot` and supporting packages:
 
