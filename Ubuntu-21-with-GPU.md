@@ -4,7 +4,7 @@
 
 3. Create a new environment for pixplot:
 
-`conda create --name pixplot python=3.7` 
+`conda create --name pixplot python=3.6` 
 
 `conda activate pixplot`
 
