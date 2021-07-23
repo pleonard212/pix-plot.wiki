@@ -20,9 +20,15 @@ We can re-run Pixplot and tell it to use this metadata, even though it doesn't d
 
 `pixplot --images "flowers/*.jpg" --metadata "flower-metadata.csv"`
 
-There's not much point in looking at the result -- but you will get some warning messages if you have more lines in your spreadsheet than you have images, or vice versa.  These warnings won't stop your visualization from being built, but they are good to watch for as you debut your metadata file.
+There's not much point in looking at the result -- but you will get some warning messages if you have more lines in your metadata file than you have images, or vice versa.  These warnings won't stop your visualization from being built, but they are good to watch for as you debut your metadata file.
  
 
 ## Adding links to other websites
 
-Let's say you've downloaded your images from a museum website, and you'd like to let uses see their original context.  You can do this by adding in a `
+Let's say you've downloaded your images from a museum website, and you'd like to let uses see their original context.  You can do this by adding in a `permalink` column to your metadata file:
+
+|filename|permalink|
+|--------|--------|
+|flower1.jpg|http://example.com/flower1.jpg|
+|flower2.jpg|http://example.com/flower2.jpg|
+|flower3.jpg|http://example.com/flower3.jpg|
