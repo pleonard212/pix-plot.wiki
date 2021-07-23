@@ -4,7 +4,7 @@ The first thing you need to know about metadata (data about data) in Pixplot is:
 
 Nearly everything about Pixplot will work with just this one command-line argument: zooming and scrolling, seeing one image close-up, and changing layouts.  So why would you want to add metadata to the mix?  Let's examine a few use cases.
 
-##Creating a basic metadata document
+## Creating a basic metadata document
 First, let's set up the absolute minimum of what we need to use metadata: a CSV (comma-separated values) text file with one column.
 
 ```
