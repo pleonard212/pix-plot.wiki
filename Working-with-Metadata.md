@@ -36,3 +36,15 @@ Let's say you've downloaded your images from a museum website, and you'd like to
 Each of these links will then be attached to its respective image when you click on a picture and invoke the "lightbox mode".  The link icon is the eye at the right of this image:
 
 ![](http://pixplot.yale.edu/wiki/permalink-arrow.jpg)
+
+## Adding a description
+
+Sometimes file names don't make it clear what an image is.  We can add actual descriptions to the pictures by using a `description` column:
+
+|filename|description|
+|--------|--------|
+|flower1.jpg|Red Flower|
+|flower2.jpg|"Blue Flower, collected in Greece."|
+|flower3.jpg|Orange Flower|
+
+Because we're using the CSV format for our metadata, which uses commas to separate fields, it's important to enclose any descriptions that contain a comma in double quotes, as the second line in the file above does.
