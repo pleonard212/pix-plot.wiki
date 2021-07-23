@@ -7,7 +7,6 @@ Nearly everything about Pixplot will work with just this one command-line argume
 ## Creating a basic metadata document
 First, let's set up the absolute minimum of what we need to use metadata: a CSV (comma-separated values) text file with one column, one header, and three data rows:
 
-
 |filename|
 |--------|
 |flower1.jpg|
@@ -22,6 +21,6 @@ We can re-run Pixplot and tell it to use this metadata, even though it doesn't d
 `pixplot --images "flowers/*.jpg" --metadata "flower-metadata.csv"`
  
 
-##Adding links to other websites
+## Adding links to other websites
 
 Let's say you've downloaded your images from a museum website, and you'd like to let uses see their original context.  You can do this by adding in a `
