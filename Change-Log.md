@@ -1,4 +1,5 @@
 ## Jul 21, 2021
+### CUDA-accelerated UMAP
 We now support [rapids.ai](https://rapids.ai/)-accelerated UMAP dimensionality reduction, greatly reducing the time necessary to embed the 2,048-dimensional space into two dimensions.  Here is a comparison of regular (umap-learn) and cuda-accelerated (rapids.ai) UMAP on the same dataset:
 
 ```
