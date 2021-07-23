@@ -33,6 +33,6 @@ Let's say you've downloaded your images from a museum website, and you'd like to
 |flower2.jpg|http://example.com/flower2.html|
 |flower3.jpg|http://example.com/flower3.html|
 
-Each of these links will appear
+Each of these links will then be attached to its respective image when you click on a picture and invoke the "lightbox mode".  The link icon is the eye at the right of this image:
 
 ![](http://pixplot.yale.edu/wiki/permalink-arrow.jpg)
