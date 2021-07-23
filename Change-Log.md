@@ -13,3 +13,4 @@ oslo no hyperparameters rapidsai umap:
 2021-07-20 17:21:43.098537: Creating umap pointgrid
 =	2 seconds
 ```
+Due to the complexities of rapids.ai, we recommend setting up a conda environment as detailed on their [setup page](https://rapids.ai/start.html#get-rapids).  Pixplot, which now uses TensorFlow 2.x (see below) can be set up in this conda environment and will automatically use gpu acceleration if the rapids.ai libraries are present and importable.
