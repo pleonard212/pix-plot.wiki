@@ -47,4 +47,4 @@ Sometimes file names don't make it clear what an image is.  We can add actual de
 |flower2.jpg|"Blue Flower, collected in Greece."|
 |flower3.jpg|Orange Flower|
 
-Because we're using the CSV format for our metadata, which uses commas to separate fields, it's important to enclose any descriptions that contain a comma in double quotes, as the second line in the file above does.
+Because we're using the CSV format for our metadata, which uses commas to separate fields, it's important to enclose any descriptions that contain a comma in double quotes.  The second line in the file above does this.
