@@ -7,12 +7,13 @@ Nearly everything about Pixplot will work with just this one command-line argume
 ## Creating a basic metadata document
 First, let's set up the absolute minimum of what we need to use metadata: a CSV (comma-separated values) text file with one column, one header, and three data rows:
 
-```
-filename
-flower1.jpg
-flower2.jpg
-flower3.jpg
-```
+
+|filename|
+|--------|
+|flower1.jpg|
+|flower2.jpg|
+|flower3.jpg|
+
 
 We'll call this file `flower-metadata.csv` and save it in the same place where our `flowers` folder is.
 
