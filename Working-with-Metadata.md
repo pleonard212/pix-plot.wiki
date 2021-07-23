@@ -32,3 +32,7 @@ Let's say you've downloaded your images from a museum website, and you'd like to
 |flower1.jpg|http://example.com/flower1.html|
 |flower2.jpg|http://example.com/flower2.html|
 |flower3.jpg|http://example.com/flower3.html|
+
+Each of these links will appear
+
+![](http://pixplot.yale.edu/wiki/permalink-arrow.jpg)
