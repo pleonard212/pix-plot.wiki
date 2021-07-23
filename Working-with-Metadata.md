@@ -19,6 +19,8 @@ We'll call this file `flower-metadata.csv` and save it in the same place where o
 We can re-run Pixplot and tell it to use this metadata, even though it doesn't do much yet:
 
 `pixplot --images "flowers/*.jpg" --metadata "flower-metadata.csv"`
+
+There's not much point in looking at the result -- but you will get some warning messages if you have more lines in your spreadsheet than you have images, or vice versa.  These warnings won't stop your visualization from being built, but they are good to watch for as you debut your metadata file.
  
 
 ## Adding links to other websites
