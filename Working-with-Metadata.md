@@ -48,3 +48,22 @@ Sometimes file names don't make it clear what an image is.  We can add actual de
 |flower3.jpg|Orange Flower|
 
 Because we're using the CSV format for our metadata, which uses commas to separate fields, it's important to enclose any descriptions that contain a comma in double quotes.  The second line in the file above does this.
+
+## Adding a year
+
+If your collection of images spans a long time period, it can be interesting to allow users to see how different date thresholds affect the visualization. We can enable this by adding a year column:
+
+|filename|year|
+|--------|--------|
+|flower1.jpg|1997|
+|flower2.jpg|1960|
+|flower3.jpg|2002|
+
+### Formatting years
+Currently, Pixplot expects years to be a four-digit integer between 1 and the current year. This means that dates such as `1997-03-12` should be shortened to `1997`.
+
+### Specificity in years
+It's very common that your dataset might contain values such as "1930s" or "around 1930" instead of a precise year.  These values won't stop your visualization from being built, but they will generate warning messages.  You may wish to use a tool such as [Open Refine](https://openrefine.org/) to see how many of your years are "well formed", which is to say between 1 and 2021.
+
+### Partial year metadata
+You don't have to add years for every row, but if you find you have a dataset with very spotty time coverage, you may wish to reconsider using this column. We've found it works best when your images is 80-90% well-dated.
