@@ -14,3 +14,10 @@ oslo no hyperparameters rapidsai umap:
 =	2 seconds
 ```
 Due to the complexities of rapids.ai, we recommend setting up a conda environment as detailed on their [setup page](https://rapids.ai/start.html#get-rapids).  Pixplot, which now uses TensorFlow 2.x (see below) can be set up in this conda environment and will automatically use gpu acceleration if the rapids.ai libraries are present and importable.
+
+## Jul 20, 2021
+### Migrating to TensorFlow 2.0
+
+Pixplot now uses TensorFlow 2.x instead of 1.x.  This will allow us to take advantage of newer GPUs, such as NVIDIA's 30x0 series, as well as gpu acceleration at other stages in our pipeline.
+
+This shift does mean we have deprecated the TF1.x-based OpenPose support.  We're looking at building a more robust framework for multiple kinds of specialized neural networks -- poses, faces, car makes, etc -- and hope to have some wiki pages about how to integrate these networks soon.
