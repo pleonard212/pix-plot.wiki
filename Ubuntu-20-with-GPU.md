@@ -23,6 +23,8 @@
 
 `pip install tensorflow-gpu==1.14.0` (This adds in the GPU-accelerated version)
 
+`pip install MulticoreTSNE hdbscan` (These are difficult to install on Windows, but easy on Ubuntu.)
+
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
 
 6. Get a sample dataset:
