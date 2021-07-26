@@ -1,11 +1,12 @@
-1. Since Ubuntu 20 ships with NVIDIA's proprietary binary display drivers, the installation is a bit simpler than earlier versions. Ensure you tick the box allowing for Third-Party Software during the OS installation.
+1. Since Ubuntu 20 ships with NVIDIA's proprietary binary display drivers, the installation is a bit simpler than earlier versions. Ensure you tick the box allowing for Third-Party Software during the OS installation.  We'll also need `cmake`:
+
+`sudo apt-get install cmake`
 
 2. Install [anaconda](https://www.anaconda.com).
 
 3. Create a new environment for pixplot:
 
 `conda create --name pixplot python=3.6` (Tensorflow will not yet work easily with python 3.7)
-
 
 `conda activate pixplot`
 
