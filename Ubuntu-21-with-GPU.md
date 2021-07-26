@@ -1,4 +1,6 @@
-1. Since Ubuntu 21 ships with NVIDIA's proprietary binary display drivers, the installation is a bit simpler than earlier versions. Ensure you tick the box allowing for Third-Party Software during the OS installation.
+1. Since Ubuntu 21 ships with NVIDIA's proprietary binary display drivers, the installation is a bit simpler than earlier versions. Ensure you tick the box allowing for Third-Party Software during the OS installation. We'll also need `cmake`:
+
+`sudo apt-get install cmake`
 
 2. Install [anaconda](https://www.anaconda.com).
 
