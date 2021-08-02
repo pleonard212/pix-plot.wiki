@@ -21,9 +21,9 @@
 
 7. Install `pixplot` and supporting packages:
 
-`pip install pixplot` (will install the CPU version of TensorFlow)
+`pip install https://github.com/yaledhlab/pix-plot/archive/master.zip` 
 
-`pip install tensorflow-gpu` (the GPU-accelerated version)
+`pip install tensorflow-gpu` 
 
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
 
