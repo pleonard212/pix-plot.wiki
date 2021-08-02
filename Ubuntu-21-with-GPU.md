@@ -4,15 +4,13 @@
 
 3. Create a new environment for pixplot:
 
-`conda create --name pixplot python=3.6` 
+`conda create --name pixplot python=3.7` 
 
 `conda activate pixplot`
 
 4. `conda install -c anaconda cudnn`
 
-(This will install cudatoolkit 10.2; we need 10.0 for complicated reasons.)
-
-`conda install cudatoolkit=10.0`
+`conda install cudatoolkit=11`
 
 `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/[user_name]/miniconda3/envs/pixplot/lib/`
 
