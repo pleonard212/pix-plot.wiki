@@ -1,6 +1,4 @@
-1. Since Ubuntu 21 ships with NVIDIA's proprietary binary display drivers, the installation is a bit simpler than earlier versions. Ensure you tick the box allowing for Third-Party Software during the OS installation. We'll also need `cmake`:
-
-`sudo apt-get install cmake`
+1. Since Ubuntu 21 ships with NVIDIA's proprietary binary display drivers, the installation is a bit simpler than earlier versions. Ensure you tick the box allowing for Third-Party Software during the OS installation. 
 
 2. Install [anaconda](https://www.anaconda.com).
 
@@ -23,7 +21,7 @@
 `pip install https://github.com/yaledhlab/pix-plot/archive/master.zip` 
 
 `pip install tensorflow-gpu==1.14.0` (This adds in the GPU-accelerated version)
-
+`pip install cmake==3.18.4` (This is needed for the below two packages, MulticoreTSNE and hdbscan.)
 `pip install MulticoreTSNE hdbscan` (These are difficult to install on Windows, but easy on Ubuntu.)
 
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
