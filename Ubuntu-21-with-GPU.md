@@ -20,11 +20,14 @@
 
 `pip install https://github.com/yaledhlab/pix-plot/archive/master.zip` 
 
-`pip install tensorflow-gpu==1.14.0` (This adds in the GPU-accelerated version)
+`pip install tensorflow-gpu` (This adds in the GPU-accelerated version)
 
 `pip install cmake==3.18.4` (This is needed for the below two packages, MulticoreTSNE and hdbscan.)
 
 `pip install MulticoreTSNE hdbscan` (These are difficult to install on Windows, but easy on Ubuntu.)
+
+(If you're upgrading an existing conda environment, and encounter a problem importing hdbscan, try:
+`pip install hdbscan --no-build-isolation --no-binary :all:`)
 
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
 
