@@ -8,9 +8,11 @@
 
 `conda activate pixplot`
 
-4. `conda install -c anaconda cudnn`
+4. Install the CUDA toolkit and cudNN:
 
 `conda install cudatoolkit=11`
+
+`conda install -c anaconda cudnn`
 
 `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/[user_name]/miniconda3/envs/pixplot/lib/`
 
