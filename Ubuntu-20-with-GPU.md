@@ -16,9 +16,7 @@
 
 5. Install `pixplot` and supporting packages:
 
-`pip install pixplot` 
-
-`pip install MulticoreTSNE hdbscan` (These are difficult to install on Windows, but easy on Ubuntu.)
+`pip install https://github.com/yaledhlab/pix-plot/archive/master.zip` 
 
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
 
