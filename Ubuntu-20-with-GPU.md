@@ -41,6 +41,8 @@ In another terminal window, you can run `watch -n 0.1 nvidia-smi` to monitor how
 ## Optional: Installing HDBScan
 
 `sudo apt install build-essentials`
+
 `pip install hdbscan`
+
 `pip install numpy==1.20` (pip may complain this is incompatible with Tensorflow, but it seems to work fine, at least with Tensorflow 2.5)
 
