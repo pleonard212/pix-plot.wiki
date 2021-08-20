@@ -1,3 +1,25 @@
+## Aug 19, 2021
+### Optional "Demonstration" mode available
+
+We've added a feature to allow for an automated "tour" through a pixplot visualization.  Adding `#demo` to the end of any pixplot url, for example:
+
+http://pixplot.yale.edu/v2/attract-mk/#demo
+
+... will, after a few seconds, begin a tour through the hotspots that exist in the visualization.  The camera will zoom in and out of each hotspot, and show a few representative images from each.  The timing of the demonstration mode is customizable by looking at this section of the code:
+
+```
+  this.delays = {
+     initialize: 60000, // ms of inactivity required to start attract mode
+     layoutChange: 4000, // ms of inactivity between zooming out and changing layout
+     clusterZoom: 4000, // ms between changing layout and flying to a cluster
+     beforeLightbox: 4000, // ms after zoom until we show the lightbox
+     betweenLightbox: 3000, // ms between images in the lightbox
+     afterLightbox: 2000, // ms after closing lightbox until next view
+   }
+```
+
+Visualizations built with pixplot after [this commit](https://github.com/YaleDHLab/pix-plot/commit/2519dee9e684f870c4a74998ecab7f64a9d626e5) will have the demo option available, but disabled by default.  Add `#demo` on to the end of a URL to activate the demonstration mode.
+
 ## Jul 21, 2021
 ### CUDA-accelerated UMAP
 We now support [rapids.ai](https://rapids.ai/)-accelerated UMAP dimensionality reduction, greatly reducing the time necessary to embed the 2,048-dimensional space into two dimensions.  Here is a comparison of regular (umap-learn) and cuda-accelerated (rapids.ai) UMAP on the same dataset:
