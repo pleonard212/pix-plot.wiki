@@ -10,7 +10,7 @@
 
 4. Install the CUDA toolkit and cudNN:
 
-`conda install cudatoolkit=11`
+`conda install cudatoolkit=11.0`
 
 `conda install -c anaconda cudnn`
 
@@ -20,11 +20,9 @@
 
 `pip install https://github.com/yaledhlab/pix-plot/archive/master.zip` 
 
-`pip install tensorflow-gpu` (This adds in the GPU-accelerated version)
+`pip install cmake==3.18.4` (This is needed for hdbscan.)
 
-`pip install cmake==3.18.4` (This is needed for the below two packages, MulticoreTSNE and hdbscan.)
-
-`pip install MulticoreTSNE hdbscan` (These are difficult to install on Windows, but easy on Ubuntu.)
+`pip install hdbscan` (This is difficult to install on Windows, but easy on Ubuntu.)
 
 (If you're upgrading an existing conda environment, and encounter a problem importing hdbscan, try:
 `pip install hdbscan --no-build-isolation --no-binary :all:`)
