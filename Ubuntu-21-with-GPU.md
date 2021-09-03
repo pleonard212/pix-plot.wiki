@@ -10,7 +10,7 @@
 
 4. Install the CUDA toolkit and cudNN:
 
-`conda install cudatoolkit=11.0`
+`conda install cudatoolkit=11`
 
 `conda install -c anaconda cudnn`
 
