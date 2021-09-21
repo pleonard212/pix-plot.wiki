@@ -1,5 +1,5 @@
 ## Sep 17, 2021
-### Enhancing our use of Aligned UMAP for multiple hyperparameter dimensionality reduction runs
+### Better Aligned UMAP for exploring hyperparameters
 
 We've seen some great results from running **multiple** UMAP reductions of the 2,048-dimension feature space, and then animating between them.
 
@@ -12,6 +12,15 @@ To recap, you can execute pixplot with a runtime argument such as:
 Part of what makes this feature possible is the [Aligned UMAP](https://umap-learn.readthedocs.io/en/latest/aligned_umap_basic_usage.html) feature of Leland McInnes' package.  This variant way of running multiple dimensionality reductions attempts to minimize the random variation between plural layouts, allowing you to focus on what's actually changing or moving between different hyperparameter settings.
 
 However, we'd noticed the _highest_ value for `n_neighbors` -- regardless of what it was -- sometimes resulted in a blob of a reduction, compared with other values' more interesting layouts.  With [this commit](https://github.com/YaleDHLab/pix-plot/pull/240), we're adjusting how we invoke Aligned UMAP slightly, and we seem to be getting better results for that one highest value of `n_neighbors`. We'd welcome feedback from other folks who are exploring this feature.
+
+## Sep 16, 2021
+### Better image picking
+
+With [this commit](https://github.com/YaleDHLab/pix-plot/commit/f46bf838be5cb8277773c7549b758b212d5eefc4), we're enhancing the tools available to users from making considered selections of images from a pixplot visualization.  
+
+First, we've  added the ability to shift-click images to add or remove them from the lasso'd group.  You can use this to draw a big loop around the images you want, and then shift-click to selectively add or remove a few from the group.
+
+Secondly, when you used the lasso to draw a line around a set of interesting images, you could bring up a "light table" view of those images, and use this gridded layout to selectively remove images from a list to be downloaded for other purposes.  However, your choices in removing certain images (a zebra that snuck into a group of horses, for example) weren't reflected in the grouping 'behind' the light table view -- the images you had selected with the lasso originally. Now, they are.
 
 
 ## Aug 19, 2021
