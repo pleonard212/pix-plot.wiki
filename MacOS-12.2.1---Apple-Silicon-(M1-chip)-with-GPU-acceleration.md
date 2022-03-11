@@ -44,17 +44,17 @@
 
 `pip install --force-reinstall https://files.pythonhosted.org/packages/34/4e/a491038f9bb13ea7f69874789d2cb69577eefb16724d678602f42222128f/Pillow-9.0.1-1-cp39-cp39-macosx_11_0_arm64.whl`
 
-7. Install `numba` via conda, not pip:
+8. Install `numba` via conda, not pip:
 
 `conda install -c numba numba`
 
-8. Run `python setup.py install`
+9. Run `python setup.py install`
 
-9. Optional steps past this point:
+10. Optional steps past this point:
 
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
 
-10. Get a sample dataset:
+11. Get a sample dataset:
 
 `python`
 
@@ -64,7 +64,7 @@
 
 (now exit python via `quit()` or <kbd>CTRL</kbd>+<kbd>D</kbd>)
 
-11. Test the installation:
+12. Test the installation:
 
 `time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata/metadata.csv" --shuffle`
 
