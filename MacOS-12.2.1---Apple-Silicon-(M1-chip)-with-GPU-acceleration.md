@@ -41,13 +41,18 @@
     'matplotlib'
   ],
 ```
-7. Run `python setup.py install`
 
-8. Optional steps past this point:
+7. Install `numba` via conda, not pip:
+
+`conda install -c numba numba`
+
+8. Run `python setup.py install`
+
+9. Optional steps past this point:
 
 `pip install image_datasets`  (a helper utility to easily grab pixplot-ready datasets)
 
-6. Get a sample dataset:
+10. Get a sample dataset:
 
 `python`
 
@@ -57,7 +62,7 @@
 
 (now exit python via `quit()` or <kbd>CTRL</kbd>+<kbd>D</kbd>)
 
-7. Test the installation:
+11. Test the installation:
 
 `time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata/metadata.csv" --shuffle`
 
