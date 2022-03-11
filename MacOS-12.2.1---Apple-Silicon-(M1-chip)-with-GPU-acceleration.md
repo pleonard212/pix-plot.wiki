@@ -12,9 +12,7 @@
 
 `conda install -c apple tensorflow-deps` 
 
-`pip install tensorflow-macos`
-
-`pip install tensorflow-metal`
+`pip install tensorflow-macos tensorflow-metal`
 
 5. Clone `pixplot`:
 
