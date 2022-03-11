@@ -25,7 +25,6 @@
     'glob2',
     'h5py',
     'iiif-downloader',
-    'numpy==1.20.0',
     'Pillow',
     'pointgrid>=0.0.2',
     'python-dateutil>=2.8.0',
@@ -44,6 +43,10 @@
 7. Install `numba` via conda, not pip:
 
 `conda install -c numba numba`
+
+Fix a few issues:
+
+`pip install numpy==1.20.0 pytz`
 
 8. Run `python setup.py install`
 
