@@ -1,3 +1,8 @@
+## March 2022
+### Preliminary installation instructions for Apple Silicon (M1) Mac hardware acceleration:
+
+[MacOS 12.2.1 Apple Silicon (M1 chip) with GPU acceleration](https://github.com/YaleDHLab/pix-plot/wiki/MacOS-12.2.1---Apple-Silicon-(M1-chip)-with-GPU-acceleration)
+
 ## Sep 17, 2021
 ### Better Aligned UMAP for exploring hyperparameters
 
