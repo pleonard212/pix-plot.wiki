@@ -28,7 +28,6 @@
     'h5py',
     'iiif-downloader',
     'numpy',
-    'Pillow>=6.1.0',
     'pointgrid>=0.0.2',
     'python-dateutil>=2.8.0',
     'scikit-learn',
@@ -41,6 +40,9 @@
     'matplotlib'
   ],
 ```
+7. Fix Pillow:
+
+`pip install --force-reinstall https://files.pythonhosted.org/packages/34/4e/a491038f9bb13ea7f69874789d2cb69577eefb16724d678602f42222128f/Pillow-9.0.1-1-cp39-cp39-macosx_11_0_arm64.whl`
 
 7. Install `numba` via conda, not pip:
 
