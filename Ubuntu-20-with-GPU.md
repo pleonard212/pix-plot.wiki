@@ -38,7 +38,7 @@ In another terminal window, you can run `watch -n 0.1 nvidia-smi` to monitor how
 
 ## Optional: Installing HDBScan
 
-`sudo apt install build-essentials`
+`sudo apt install build-essential`
 
 `pip install hdbscan`
 
