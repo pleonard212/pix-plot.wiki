@@ -1,5 +1,5 @@
 ## November 2022
-### Automatics hotspots documentation
+### Automatic hotspots documentation
 
 [Added](https://github.com/YaleDHLab/pix-plot/blob/master/README.md#curating-automatic-hotspots) clarifying language about which clustering method is used for automatic hotspots, and tip for using hdbscan on smaller-scale data.
 
