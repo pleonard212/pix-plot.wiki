@@ -30,7 +30,7 @@ python -m pip install tensorflow-metal
     'h5py',
     'iiif-downloader',
     'matplotlib',
-    'numpy<1.24',
+    'numpy==1.23.5',
     'numba',
     'pytz',
     'pointgrid>=0.0.2',
