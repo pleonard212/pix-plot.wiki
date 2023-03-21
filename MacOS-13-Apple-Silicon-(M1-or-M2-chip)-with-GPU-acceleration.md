@@ -44,3 +44,17 @@ python -m pip install tensorflow-metal
     'yale-dhlab-keras-preprocessing>=1.1.1',
   ],
 ```
+6. Install: 
+```
+python setup.py install
+```
+
+7. Temporary fixes till we figure things out:
+```
+pip install --force matplotlib
+pip install --force scipy
+pip install --force numba
+```
+
+8. Run:
+`time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata/metadata.csv" --shuffle`
