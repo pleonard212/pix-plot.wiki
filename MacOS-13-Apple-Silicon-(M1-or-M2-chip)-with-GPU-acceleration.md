@@ -14,7 +14,6 @@
 conda install -c apple tensorflow-deps
 python -m pip install tensorflow-macos
 python -m pip install tensorflow-metal
-pip3 install numpy --upgrade
 ```
 
 5. Clone `pixplot`:
@@ -30,6 +29,8 @@ pip3 install numpy --upgrade
     'glob2',
     'h5py',
     'iiif-downloader',
+    'matplotlib',
+    'numpy<1.24',
     'numba',
     'pytz',
     'pointgrid>=0.0.2',
@@ -41,6 +42,5 @@ pip3 install numpy --upgrade
     'umap-learn',
     'yale-dhlab-rasterfairy>=1.0.3',
     'yale-dhlab-keras-preprocessing>=1.1.1',
-    'matplotlib'
   ],
 ```
