@@ -24,12 +24,13 @@ pip3 install numpy --upgrade
 6. Adjust the `install_requires` section of `setup.py` to read as follows:
 
 ```
-  install_requires=[
+ install_requires=[
     'cmake',
     'Cython',
     'glob2',
     'h5py',
     'iiif-downloader',
+    'pytz'
     'pointgrid>=0.0.2',
     'python-dateutil>=2.8.0',
     'scikit-learn',
