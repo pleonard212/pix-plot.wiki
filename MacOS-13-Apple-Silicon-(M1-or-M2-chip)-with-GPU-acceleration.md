@@ -30,7 +30,8 @@ pip3 install numpy --upgrade
     'glob2',
     'h5py',
     'iiif-downloader',
-    'pytz'
+    'numba',
+    'pytz',
     'pointgrid>=0.0.2',
     'python-dateutil>=2.8.0',
     'scikit-learn',
