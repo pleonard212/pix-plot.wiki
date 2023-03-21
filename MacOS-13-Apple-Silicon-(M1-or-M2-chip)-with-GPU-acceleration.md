@@ -57,4 +57,7 @@ pip install --force numba
 ```
 
 8. Run:
-`time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata/metadata.csv" --shuffle`
+
+```
+time pixplot --images="datasets/oslomini/images/*.jpg" --metadata="datasets/oslomini/metadata/metadata.csv" --shuffle
+```
