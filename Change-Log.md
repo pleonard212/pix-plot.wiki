@@ -1,3 +1,6 @@
+## March 2026
+Small changes to work better on modern OS X (Tahoe etc).  More updates coming soon!
+
 ## November 2022
 ### Automatic hotspots documentation
 
