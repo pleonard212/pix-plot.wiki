@@ -1,3 +1,17 @@
+## December 2026
+### Python versions
+We've pinned python in setup.py and our readme file at 3.10 and 3.11, which are the versions that will work currently. We anticipate moving the codebase to compatibility with more current versions of python soon.
+
+### Installation fix
+Recent versions of `setuptools` no longer include `pkg_resources`, which caused an error the first time PixPlot ran. We now use Python's `importlib.metadata` instead, and have upgraded `umap-learn` to 0.5.7 for similar reasons.
+
+### Disabling cache now works
+PixPlot saves its working files (vectors, atlases, layouts) so repeat runs are faster. However, the `--use_cache` flag needed to be set with a very specific boolean flag that many people missed. You can now force PixPlot to regenerate everything with:
+
+`pixplot --images="images/*.jpg" --no-use_cache`
+
+The old form, `--use_cache False`, produces an error now rather than mistakenly parsing as true.
+
 ## March 2026
 Small changes to work better on modern OS X (Tahoe etc).  More updates coming soon!
 
