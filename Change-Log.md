@@ -1,4 +1,20 @@
 ## December 2026
+
+### Rasterfairy update
+Mario Klingemann's [RasterFairy](https://github.com/Quasimondo/RasterFairy) repo has seen some updates recently that fix a [longstanding](https://github.com/Quasimondo/RasterFairy/issues/13) (if occasional) bug where images were moved into long trips, rather than the expected 'gridification' of a scatter plot. In addition, his code now works better with data that's scaled in ways that PixPlot produces. 
+
+For these reasons, we're switching back to his original repo instead of the fork we had created with a few workarounds (such as coonswarp). This 
+
+Important note: if you're **__upgrading__** an existing PixPlot environment, remove our older fork first with:
+
+`pip uninstall yale-dhlab-rasterfairy`
+
+If for any reason you didn't do this, you can fix the install with:
+
+`pip install --force-reinstall --no-deps "rasterfairy @ https://github.com/Quasimondo/RasterFairy/archive/610fc842ea196fe5010f3c4786f0d5997528436d.zip"`
+
+We will eventually switch to a PyPI package for RasterFairy when one is available.
+
 ### Python versions
 We've pinned python in setup.py and our readme file at 3.10 and 3.11, which are the versions that will work currently. We anticipate moving the codebase to compatibility with more current versions of python soon.
 
