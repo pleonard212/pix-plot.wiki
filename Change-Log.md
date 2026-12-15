@@ -1,7 +1,7 @@
 ## December 2026
 
 ### Rasterfairy update
-Mario Klingemann's [RasterFairy](https://github.com/Quasimondo/RasterFairy) repo has seen some updates recently that fix a [longstanding](https://github.com/Quasimondo/RasterFairy/issues/13) (if occasional) bug where images were moved into long trips, rather than the expected 'gridification' of a scatter plot. In addition, his code now works better with data that's scaled in ways that PixPlot produces. 
+Mario Klingemann's [RasterFairy](https://github.com/Quasimondo/RasterFairy) repo has seen some updates recently that fix a [longstanding](https://github.com/Quasimondo/RasterFairy/issues/13) (if occasional) bug where images were moved into long strips, rather than the expected 'gridification' of a scatter plot. In addition, his code now works better with data that's scaled in ways that PixPlot produces. 
 
 For these reasons, we're switching back to his original repo instead of the fork we had created with a few workarounds (such as coonswarp). 
 
