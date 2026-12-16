@@ -1,5 +1,8 @@
 ## December 2026
 
+### Multi-threaded image processing
+We now use 80% of the available cores to create image thumbnails, and the 'atlas' textures that are used in the WebGL viewer. This helps us go from from 46 to 7 seconds (thumbnails) and 173 to 32 seconds (atlasses) on a dataset with 30,000 images. You can specify a higher or lower number of threads with `--n_jobs`.
+
 ### Rasterfairy update
 Mario Klingemann's [RasterFairy](https://github.com/Quasimondo/RasterFairy) repo has seen some updates recently that fix a [longstanding](https://github.com/Quasimondo/RasterFairy/issues/13) (if occasional) bug where images were moved into long strips, rather than the expected 'gridification' of a scatter plot. In addition, his code now works better with data that's scaled in ways that PixPlot produces. 
 
