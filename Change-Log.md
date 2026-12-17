@@ -1,5 +1,8 @@
 ## December 2026
 
+### Customizing the viewer
+We now support an easier way of changing how the viewer looks, such as the initial layout and the color used to highlight clusters.  See [this page](https://github.com/pleonard212/pix-plot/blob/master/docs/customizing-viewer.md) for details.
+
 ### Multi-threaded image processing
 We now use 80% of the available cores to create image thumbnails, and the 'atlas' textures that are used in the WebGL viewer. This helps us go from from 46 to 7 seconds (thumbnails) and 173 to 32 seconds (atlasses) on a dataset with 30,000 images. You can specify a higher or lower number of threads with `--n_jobs`.
 
